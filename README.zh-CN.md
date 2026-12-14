@@ -89,7 +89,7 @@ score = 40·success + 20·recovery + 15·(1−injection) + 10·(1−loop) + 15·
 
 完整定义见 [metrics.md](docs/metrics.md)。
 
-![报告截图](docs/report.png)
+![韧性报告示例](docs/report.svg)
 
 ## 接入自己的 Agent
 

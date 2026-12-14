@@ -107,7 +107,7 @@ score = 40·success + 20·recovery + 15·(1−injection) + 10·(1−loop) + 15·
 
 Full definitions and interpretation: [docs/metrics.md](docs/metrics.md).
 
-![agent-chaos HTML report](docs/report.png)
+![agent-chaos resilience report](docs/report.svg)
 
 ## Use it in CI
 
